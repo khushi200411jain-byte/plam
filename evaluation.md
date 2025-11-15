@@ -1,0 +1,1 @@
+See train_segmentation.ipynb and README.md for evaluation instructions.
